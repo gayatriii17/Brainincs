@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171b72">
+<title>Brainincs — Pixel Space Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="stars"></div>
+<header class="top"><a class="brand" href="#"><span class="brand-icon">✦</span> BRAININCS</a><div class="top-right"><span class="live-dot"></span> GEMINI POWERED <span class="top-pill">PIXEL SPACE ACADEMY</span></div></header>
+<main>
+<section id="home" class="screen active">
+  <div class="hero panel">
+    <div class="planet planet-one"></div><div class="planet planet-two"></div>
+    <div class="ship">🚀</div><div class="meteor m1">☄️</div><div class="meteor m2">☄️</div>
+    <p class="eyebrow">✦ YOUR NEXT LEARNING ADVENTURE ✦</p>
+    <h1>QUIZ<br>PIXEL<br><span>SPACESHIP</span></h1>
+    <p class="hero-copy">Learn new skills. Beat the levels. Become a knowledge legend.</p>
+    <div class="hearts">♥ ♥ ♥ ♥ ♥</div>
+    <button id="startBtn" class="arcade-btn">START MISSION <span>▶</span></button>
+    <div class="hero-foot">POWERED BY GEMINI AI · BUILT FOR CURIOUS MINDS</div>
+  </div>
+  <div class="feature-row">
+    <article class="feature panel"><span>🧠</span><b>AI GENERATED</b><small>Fresh questions, every mission</small></article>
+    <article class="feature panel"><span>🛸</span><b>AI STUDY HINTS</b><small>Hints and explanations that teach</small></article>
+    <article class="feature panel"><span>🏆</span><b>SKILL REPORT</b><small>Discover what to learn next</small></article>
+  </div>
+</section>
+<section id="setup" class="screen">
+ <div class="section-head"><button class="back" data-go="home">← HOME</button><span class="eyebrow">MISSION CONTROL</span></div>
+ <div class="setup-grid">
+  <div class="panel setup-panel">
+   <div class="mini-title">01 / PLAYER</div><label for="player">Pilot name</label><input id="player" maxlength="24" placeholder="e.g. Space Cadet" value="">
+   <div class="mini-title gap-top">02 / SELECT YOUR GALAXY</div>
+   <div class="topics">
+    <button class="topic selected" data-topic="Python">🐍<span>Python</span></button><button class="topic" data-topic="JavaScript">🟨<span>JavaScript</span></button>
+    <button class="topic" data-topic="C Programming">💻<span>C</span></button><button class="topic" data-topic="Data Structures">🧩<span>DSA</span></button>
+    <button class="topic" data-topic="Artificial Intelligence">🤖<span>AI</span></button><button class="topic" data-topic="Computer Networks">🌐<span>Networks</span></button>
+   </div>
+   <label for="customTopic">Or enter any topic</label><input id="customTopic" placeholder="e.g. DBMS normalization, space science...">
+   <div class="mini-title gap-top">03 / DIFFICULTY</div>
+   <div class="difficulty"><button class="level selected" data-level="easy">🟢 ROOKIE</button><button class="level" data-level="medium">🟡 EXPLORER</button><button class="level" data-level="hard">🔴 GALACTIC</button></div>
+   <label for="focus">What do you want to practise? <em>optional</em></label><input id="focus" placeholder="e.g. loops, recursion, real-world use">
+   <button id="generateBtn" class="arcade-btn full">GENERATE MY MISSION ✦</button>
+   <p id="setupError" class="error" role="alert"></p>
+  </div>
+  <aside class="panel mission-card"><div class="alien">👾</div><h2>MISSION<br>BRIEFING</h2><p>Gemini will build a fresh quiz based on your topic and level.</p><ul><li>8 AI-generated questions</li><li>Helpful hints when you're stuck</li><li>Instant explanations</li><li>Personalised learning report</li></ul><div class="mission-stamp">READY<br>PLAYER 1</div></aside>
+ </div>
+</section>
+<section id="quiz" class="screen">
+ <div class="quiz-top"><button class="back" data-go="home">✕ EXIT</button><div class="hud"><span>⭐ <b id="score">0</b></span><span>🔥 <b id="streak">0</b></span><span>⏱ <b id="timer">20</b>s</span></div></div>
+ <div class="progress-shell"><div id="progress" class="progress"></div></div>
+ <div class="quiz-layout">
+  <div class="panel question-panel"><div class="question-meta"><span id="qCount">QUESTION 01 / 08</span><span id="qSkill" class="skill">CORE SKILLS</span></div><div class="pilot">🚀</div><h2 id="question">Preparing your mission...</h2><div id="hint" class="hint hidden"></div><button id="hintBtn" class="hint-btn">💡 NEED A HINT?</button></div>
+  <div id="options" class="options"></div>
+ </div>
+ <div id="feedback" class="panel feedback hidden"></div>
+ <button id="nextBtn" class="arcade-btn full hidden">NEXT SECTOR →</button>
+</section>
+<section id="result" class="screen">
+ <div class="panel result-panel"><div class="result-ship">🛸</div><p class="eyebrow">MISSION COMPLETE</p><h1 id="resultTitle">CONGRATS!</h1><div class="score-orb"><strong id="finalScore">0/8</strong><small>YOUR SCORE</small></div><div id="resultStats" class="stats"></div><h3>🧠 YOUR AI STUDY COACH</h3><div id="coach" class="coach">Gemini is reviewing your mission...</div><div class="result-actions"><button id="retryBtn" class="arcade-btn">PLAY AGAIN</button><button id="newTopicBtn" class="ghost-btn">NEW TOPIC</button></div></div>
+</section>
+</main>
+<footer>MADE FOR EXPLORERS OF KNOWLEDGE <span>✦</span> BRAININCS 2.0</footer>
+<script src="/app.js"></script>
+</body></html>
