@@ -2,17 +2,6 @@
 
 An AI-powered learning game for the **Everyday Productivity & Developer Tools / Study Aids** hackathon track.
 
-## What changed
-- Replaced the OpenAI backend with real Gemini API calls (`gemini-2.5-flash`).
-- Gemini generates topic-specific multiple-choice questions with hints, explanations and skill tags.
-- A second Gemini call acts as a study coach and creates a personalised next-step report from the learner's score and weak skills.
-- New responsive pixel-space arcade UI inspired by the supplied Quiz Pixel Spaceship reference.
-- API key stays on the server; it is never sent to the browser.
-- Includes a Dockerfile for Cloud Run.
-
-## Important security action
-The ZIP you originally uploaded contained a live-looking OpenAI API key in `backend/.env`. Treat it as compromised: revoke/rotate it immediately in the OpenAI dashboard. Do not upload `.env` files or API keys to GitHub. This upgraded project does not use that key.
-
 ## Run locally
 Requires Node.js 20+.
 
